@@ -1,0 +1,2184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Femi Farhana &amp; Muhemmed Nibin – Wedding Invitation</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Aboreto&family=Cormorant+Infant:wght@400;500&family=Cormorant+Upright:wght@400;500;600&family=Cormorant:ital,wght@0,400;0,600;0,700;1,400&family=Gotu&family=Yaldevi:wght@400&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --gold-light: #f3ecba;
+      --gold-muted: #dcdda6;
+      --cream: #fff7e2;
+      --emerald: #45a086;
+      --amber: #e79300;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      background-color: #0b241d;
+      color: var(--gold-light);
+      font-family: 'Cormorant', serif;
+      font-variant-numeric: lining-nums tabular-nums;
+      font-feature-settings: "lnum" 1, "tnum" 1;
+    }
+
+    .num {
+      font-family: 'Times New Roman', Times, serif;
+      font-variant-numeric: lining-nums tabular-nums;
+      font-feature-settings: "lnum" 1, "tnum" 1;
+    }
+
+    /* =========================================
+       ORANGE MUSIC LIGHT BUTTON (TOP RIGHT)
+       ========================================= */
+    .music-btn {
+      position: fixed;
+      top: 24px;
+      right: 26px;
+      z-index: 200;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: #f86800;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 18px rgba(248, 104, 0, 0.65), 0 4px 14px rgba(0, 0, 0, 0.35);
+      animation: orangeLightDrift 3.6s ease-in-out infinite alternate;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .music-btn:hover {
+      transform: scale(1.08);
+      filter: brightness(1.08);
+    }
+
+    @keyframes orangeLightDrift {
+      0% {
+        translate: 0px 0px;
+        box-shadow: 0 0 16px rgba(248, 104, 0, 0.55), 0 4px 14px rgba(0, 0, 0, 0.35);
+      }
+
+      50% {
+        translate: -3px 6px;
+        box-shadow: 0 0 24px rgba(255, 132, 20, 0.85), 0 6px 18px rgba(0, 0, 0, 0.4);
+      }
+
+      100% {
+        translate: 2px -4px;
+        box-shadow: 0 0 18px rgba(248, 104, 0, 0.65), 0 4px 14px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    /* =========================================
+       SCROLL REVEAL ANIMATION
+       ========================================= */
+    .reveal {
+      opacity: 0;
+      transform: translateY(34px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================================
+       SECTION 1: PALACE COURTYARD, LANTERNS & EVENTS
+       (Hero asset is 1386x5741; teal carpet begins at ~40.1% / 166vw)
+       ========================================= */
+    .section-hero {
+      position: relative;
+      background-color: #48a389;
+      background-image: url('https://framerusercontent.com/images/uBiouh876wupNLU2FX6v6If8tHQ.png');
+      background-size: 100% auto;
+      background-position: center -18vw;
+      background-repeat: no-repeat;
+      padding: 0 20px 150px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    /* Aligns Bismillah right on the teal damask carpet below the fountain */
+    .hero-spacer {
+      height: clamp(500px, 148vw, 2240px);
+      width: 100%;
+      flex-shrink: 0;
+    }
+
+    /* Royal Couple Title Banner in the Twilight Palace Sky */
+    .hero-sky-title {
+      position: absolute;
+      top: clamp(32px, 10.5vw, 150px);
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(92vw, 980px);
+      z-index: 4;
+      text-align: center;
+      pointer-events: none;
+      color: var(--gold-light);
+      text-shadow: 0 2px 18px rgba(8, 22, 42, 0.72), 0 0 34px rgba(255, 198, 108, 0.24);
+      animation: heroSkyFade 1.15s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .hero-sky-eyebrow {
+      font-family: 'Aboreto', sans-serif;
+      font-size: clamp(11px, 1.15vw, 15px);
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      opacity: 0.92;
+      margin-bottom: 10px;
+    }
+
+    .hero-sky-names {
+      font-family: 'Cormorant Upright', serif;
+      font-weight: 500;
+      font-size: clamp(36px, 5.4vw, 76px);
+      line-height: 1.04;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-sky-names .sky-amp {
+      display: block;
+      font-size: 0.56em;
+      line-height: 0.95;
+      margin: 4px 0;
+      opacity: 0.94;
+      color: #ffe2a4;
+    }
+
+    .hero-sky-date {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 14px;
+      font-family: 'Cormorant', serif;
+      font-size: clamp(14px, 1.35vw, 18px);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      opacity: 0.9;
+    }
+
+    .hero-sky-date::before,
+    .hero-sky-date::after {
+      content: '';
+      width: clamp(22px, 3vw, 44px);
+      height: 1px;
+      background: currentColor;
+      opacity: 0.65;
+    }
+
+    @keyframes heroSkyFade {
+      from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(16px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+      }
+    }
+
+    /* Proportional Hero Backdrop Overlay Layer (synced pixel-for-pixel with hero artwork) */
+    .hero-art-layer {
+      position: absolute;
+      left: 50%;
+      top: -18vw;
+      width: 100%;
+      aspect-ratio: 1386 / 5741;
+      transform: translateX(-50%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .fountain-replacement {
+      position: absolute;
+      left: 37.5%;
+      top: 33.4%;
+      width: 25%;
+      height: 6.0355%;
+      overflow: visible;
+    }
+
+    .royal-fountain {
+      display: block;
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    .fountain-ripple {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: fountainRipple 4.4s ease-out infinite;
+    }
+
+    .fountain-ripple.delay-1 {
+      animation-delay: -1.45s;
+    }
+
+    .fountain-ripple.delay-2 {
+      animation-delay: -2.9s;
+    }
+
+    @keyframes fountainRipple {
+      0% {
+        transform: scale(0.76);
+        opacity: 0.68;
+      }
+
+      100% {
+        transform: scale(1.24);
+        opacity: 0;
+      }
+    }
+
+    .fountain-stream {
+      stroke-dasharray: 8 6;
+      animation: waterCascade 1.15s linear infinite;
+    }
+
+    .fountain-stream.alt {
+      animation-duration: 1.4s;
+      animation-delay: -0.45s;
+    }
+
+    @keyframes waterCascade {
+      to {
+        stroke-dashoffset: -28;
+      }
+    }
+
+    .fountain-plume {
+      transform-box: fill-box;
+      transform-origin: bottom center;
+      animation: plumePulse 1.9s ease-in-out infinite alternate;
+    }
+
+    @keyframes plumePulse {
+      0% {
+        transform: scaleY(0.95) scaleX(0.97);
+        opacity: 0.86;
+      }
+
+      100% {
+        transform: scaleY(1.06) scaleX(1.03);
+        opacity: 1;
+      }
+    }
+
+    .fountain-diya-glow {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: diyaGlow 2.4s ease-in-out infinite alternate;
+    }
+
+    .fountain-diya-glow.alt {
+      animation-delay: -1.2s;
+    }
+
+    @keyframes diyaGlow {
+      0% {
+        opacity: 0.65;
+        transform: scale(0.92);
+      }
+
+      100% {
+        opacity: 1;
+        transform: scale(1.14);
+      }
+    }
+
+    /* Multi-depth Continuous Bottom-to-Top Lantern Flow */
+    .lantern-field {
+      --hero-h: 3600px;
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 3;
+      overflow: hidden;
+    }
+
+    .lantern-wrap {
+      position: absolute;
+      top: 0;
+      --max-opacity: 1;
+      will-change: transform, opacity;
+      animation: lanternRise var(--fall-dur, 24s) linear var(--fall-delay, 0s) infinite;
+    }
+
+    .lantern-wrap.bg-wrap {
+      --max-opacity: 0.85;
+    }
+
+    .lantern {
+      display: block;
+      width: 100%;
+      height: auto;
+      filter: drop-shadow(0 0 14px rgba(255, 130, 15, 0.5));
+      animation: lanternSway var(--dur, 4.8s) ease-in-out infinite alternate;
+      will-change: transform;
+    }
+
+    .lantern.fg {
+      filter: drop-shadow(0 0 22px rgba(255, 138, 25, 0.72)) blur(0.6px);
+    }
+
+    .lantern.bg {
+      filter: drop-shadow(0 0 10px rgba(255, 130, 15, 0.4));
+    }
+
+    @keyframes lanternRise {
+      0% {
+        transform: translate3d(0, calc(var(--hero-h, 3600px) + 120px), 0);
+        opacity: 0;
+      }
+
+      5% {
+        opacity: var(--max-opacity, 1);
+      }
+
+      93% {
+        opacity: var(--max-opacity, 1);
+      }
+
+      100% {
+        transform: translate3d(0, -280px, 0);
+        opacity: 0;
+      }
+    }
+
+    @keyframes lanternSway {
+      0% {
+        transform: translate3d(calc(var(--sway-x, 8px) * -1), 0, 0) rotate(var(--rot-start, -5deg));
+      }
+
+      100% {
+        transform: translate3d(var(--sway-x, 8px), 0, 0) rotate(var(--rot-end, 6deg));
+      }
+    }
+
+    /* Invitation Copy */
+    .invite-details {
+      position: relative;
+      z-index: 5;
+      max-width: 820px;
+      margin: 0 auto 74px;
+    }
+
+    .bismillah {
+      font-family: 'Gotu', sans-serif;
+      font-size: clamp(14px, 1.3vw, 17px);
+      line-height: 1.7;
+      margin-bottom: 42px;
+      color: var(--gold-light);
+    }
+
+    .bismillah .arabic {
+      display: block;
+      font-size: clamp(17px, 1.6vw, 21px);
+      margin-bottom: 4px;
+    }
+
+    .invite-text {
+      font-family: 'Cormorant Upright', serif;
+      font-size: clamp(22px, 2.4vw, 31px);
+      line-height: 1.32;
+      color: var(--gold-light);
+    }
+
+    .divider-line {
+      width: 44px;
+      height: 1px;
+      background-color: var(--gold-light);
+      opacity: 0.85;
+      margin: 18px auto;
+    }
+
+    .invite-word {
+      font-family: 'Cormorant Infant', serif;
+      font-size: clamp(64px, 8.5vw, 112px);
+      line-height: 1;
+      margin: 46px 0 16px;
+      letter-spacing: 0.04em;
+      color: var(--gold-light);
+    }
+
+    .couple-large {
+      font-family: 'Cormorant Upright', serif;
+      font-size: clamp(46px, 7.2vw, 102px);
+      line-height: 0.96;
+      margin: 40px 0;
+      color: var(--gold-light);
+    }
+
+    .couple-large span {
+      display: block;
+    }
+
+    .events-intro {
+      margin-top: 32px;
+    }
+
+    /* Event Card Container (Centered) */
+    .events-grid {
+      position: relative;
+      z-index: 5;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 64px 40px;
+      width: 100%;
+      max-width: 1060px;
+      margin: 26px auto 130px;
+    }
+
+    .event-card {
+      position: relative;
+      width: 295px;
+      height: 382px;
+      border-radius: 180px;
+      background-image: url('https://framerusercontent.com/images/z8fNGgEf83GUW8GN7ddabomNq0.png');
+      background-size: cover;
+      background-position: center;
+      box-shadow: 0 0 24px rgba(0, 0, 0, 0.72);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 24px;
+      text-align: center;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .event-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8);
+    }
+
+    .event-card .flower-top {
+      position: absolute;
+      top: -28px;
+      right: -24px;
+      width: 138px;
+      pointer-events: none;
+      transform-origin: center;
+      animation: gentleBreeze 4.5s ease-in-out infinite alternate;
+    }
+
+    .event-card .flower-bottom {
+      position: absolute;
+      bottom: -24px;
+      left: 14px;
+      width: 118px;
+      pointer-events: none;
+      transform-origin: center;
+      animation: gentleBreeze 5s ease-in-out infinite alternate-reverse;
+    }
+
+    @keyframes gentleBreeze {
+      from {
+        transform: rotate(-2.5deg);
+      }
+
+      to {
+        transform: rotate(3.5deg);
+      }
+    }
+
+    .event-card h3 {
+      font-family: 'Aboreto', sans-serif;
+      font-size: 28px;
+      color: var(--emerald);
+      margin-bottom: 24px;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .event-card p {
+      font-family: 'Cormorant', serif;
+      font-size: 15px;
+      line-height: 1.4;
+      color: var(--emerald);
+      max-width: 190px;
+    }
+
+    .event-card a.route-link {
+      display: inline-block;
+      margin-top: 18px;
+      font-family: 'Cormorant', serif;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--emerald);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Pulsing CTA Ring Block */
+    .cta-block {
+      position: relative;
+      z-index: 6;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+      margin: 40px 0 80px;
+    }
+
+    .cta-block h2 {
+      font-family: 'Aboreto', sans-serif;
+      font-size: clamp(44px, 5.5vw, 72px);
+      font-weight: 400;
+      line-height: 1.12;
+      text-transform: uppercase;
+    }
+
+    .cta-block p {
+      font-family: 'Yaldevi', sans-serif;
+      font-size: clamp(16px, 1.5vw, 19px);
+    }
+
+    .pulse-ring {
+      position: relative;
+      width: 98px;
+      height: 98px;
+      margin-top: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+    }
+
+    .pulse-ring .outer {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 2px solid currentColor;
+      animation: pulseRing 2.2s ease-out infinite;
+    }
+
+    .pulse-ring .inner {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      border: 8px solid currentColor;
+      transition: transform 0.25s ease;
+    }
+
+    .pulse-ring:hover .inner {
+      transform: scale(1.12);
+    }
+
+    .calendar-ics-link {
+      margin-top: 14px;
+      font-family: 'Yaldevi', sans-serif;
+      font-size: 13px;
+      color: var(--cream);
+      opacity: 0.9;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      transition: opacity 0.25s ease;
+    }
+
+    .calendar-ics-link:hover {
+      opacity: 1;
+    }
+
+    @keyframes pulseRing {
+      0% {
+        transform: scale(0.92);
+        opacity: 0.9;
+      }
+
+      70% {
+        transform: scale(1.22);
+        opacity: 0.12;
+      }
+
+      100% {
+        transform: scale(0.92);
+        opacity: 0.9;
+      }
+    }
+
+    /* =========================================
+       ROYAL MUGHAL SEAM DIVIDERS (THEMED TRANSITIONS)
+       ========================================= */
+    .seam-divider {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 0;
+      z-index: 8;
+      pointer-events: none;
+    }
+
+    .seam-filigree-line {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 18px;
+      transform: translateY(-50%);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='18' viewBox='0 0 56 18'%3E%3Cpath d='M0 12 Q14 2 28 12 Q42 2 56 12' fill='none' stroke='%23e8cc7a' stroke-width='1.5' stroke-opacity='0.82'/%3E%3Ccircle cx='14' cy='5.5' r='1.6' fill='%23f3ecba' fill-opacity='0.88'/%3E%3Ccircle cx='42' cy='5.5' r='1.6' fill='%23f3ecba' fill-opacity='0.88'/%3E%3Ccircle cx='28' cy='12' r='1.4' fill='%23e8cc7a' fill-opacity='0.75'/%3E%3C/svg%3E");
+      background-repeat: repeat-x;
+      background-position: center;
+      -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 30%, transparent 44%, transparent 56%, #000 70%, #000 100%);
+      mask-image: linear-gradient(90deg, #000 0%, #000 30%, transparent 44%, transparent 56%, #000 70%, #000 100%);
+      filter: drop-shadow(0 2px 5px rgba(11, 34, 56, 0.3));
+    }
+
+    .seam-filigree-night {
+      height: 24px;
+      transform: translateY(-84%);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='24' viewBox='0 0 56 24'%3E%3Cpath d='M0 24 L0 13 Q14 2 28 13 Q42 2 56 13 L56 24 Z' fill='%230b2238'/%3E%3Cpath d='M0 13 Q14 2 28 13 Q42 2 56 13' fill='none' stroke='%23e5be66' stroke-width='1.6'/%3E%3Ccircle cx='14' cy='6.5' r='1.5' fill='%23f3ecba' fill-opacity='0.9'/%3E%3Ccircle cx='42' cy='6.5' r='1.5' fill='%23f3ecba' fill-opacity='0.9'/%3E%3C/svg%3E");
+      -webkit-mask-image: none;
+      mask-image: none;
+      filter: none;
+    }
+
+    .seam-centerpiece {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: min(600px, 94vw);
+      filter: drop-shadow(0 8px 20px rgba(10, 24, 20, 0.35));
+    }
+
+    .seam-centerpiece svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      overflow: visible;
+    }
+
+    .ornament-sway {
+      transform-box: fill-box;
+      transform-origin: top center;
+      animation: ornamentSway 4.2s ease-in-out infinite alternate;
+    }
+
+    .ornament-sway-delay {
+      transform-box: fill-box;
+      transform-origin: top center;
+      animation: ornamentSway 4.8s ease-in-out 0.7s infinite alternate-reverse;
+    }
+
+    @keyframes ornamentSway {
+      0% {
+        transform: rotate(-3.5deg);
+      }
+
+      100% {
+        transform: rotate(3.5deg);
+      }
+    }
+
+    .star-twinkle {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: starTwinkle 2.8s ease-in-out infinite alternate;
+    }
+
+    .star-twinkle-slow {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: starTwinkle 3.8s ease-in-out 0.9s infinite alternate-reverse;
+    }
+
+    @keyframes starTwinkle {
+      0% {
+        opacity: 0.45;
+        transform: scale(0.84);
+      }
+
+      100% {
+        opacity: 1;
+        transform: scale(1.14);
+      }
+    }
+
+    .fanoos-glow {
+      animation: fanoosGlow 2.6s ease-in-out infinite alternate;
+    }
+
+    @keyframes fanoosGlow {
+      0% {
+        opacity: 0.72;
+      }
+
+      100% {
+        opacity: 1;
+      }
+    }
+
+    /* =========================================
+       SECTION 2: BRIDE & GROOM, ARCH PHOTO (CHAMPAGNE GOLD THEME)
+       ========================================= */
+    .section-couple {
+      position: relative;
+      background-color: #bfa167;
+      padding: 170px 20px 150px;
+      color: var(--cream);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .section-couple::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(180deg, rgba(196, 165, 106, 0.42), rgba(169, 136, 78, 0.56)),
+        url('https://framerusercontent.com/images/CxMq9eNVYFWeipRkOH7L6BF7EV4.png');
+      background-size: cover;
+      background-position: center;
+      filter: grayscale(1) sepia(0.76) saturate(1.48) hue-rotate(-5deg) brightness(0.91) contrast(1.08);
+    }
+
+    .section-couple>*:not(.seam-divider) {
+      position: relative;
+      z-index: 2;
+    }
+
+    .section-couple .sub-heading,
+    .section-couple .main-heading,
+    .section-couple .story-copy,
+    .section-couple .cta-block {
+      text-shadow: 0 2px 14px rgba(72, 50, 14, 0.45);
+    }
+
+    .section-couple .sub-heading {
+      font-family: 'Aboreto', sans-serif;
+      font-size: clamp(20px, 2.2vw, 28px);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .section-couple .main-heading {
+      font-family: 'Aboreto', sans-serif;
+      font-size: clamp(44px, 5.5vw, 72px);
+      font-weight: 400;
+      line-height: 1.1;
+      margin: 8px 0 34px;
+      text-transform: uppercase;
+    }
+
+    .story-copy {
+      max-width: 820px;
+      font-family: 'Yaldevi', sans-serif;
+      font-size: clamp(15px, 1.4vw, 18px);
+      line-height: 1.58;
+      margin-bottom: 68px;
+    }
+
+    /* Ornate Arch Frame + Couple Photo Slideshow
+       Inner arch opening spans y: 37.3%..84.0%, x: 27.1%..73.3%; clipped inside opaque frame rails */
+    .arch-wrapper {
+      position: relative;
+      width: min(520px, 90vw);
+      aspect-ratio: 506 / 758;
+      margin: 0 auto 110px;
+    }
+
+    .arch-frame-overlay {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .slideshow-window {
+      position: absolute;
+      inset: 34% 19% 13% 19%;
+      clip-path: polygon(50% 0%,
+          72.6% 2.8%,
+          91.9% 10.6%,
+          100% 25.5%,
+          90.3% 55.3%,
+          95.2% 85.3%,
+          88.7% 93.4%,
+          50% 99.1%,
+          11.3% 93.4%,
+          4.8% 85.3%,
+          9.7% 55.3%,
+          0% 25.5%,
+          8.1% 10.6%,
+          27.4% 2.8%);
+      overflow: hidden;
+      z-index: 2;
+      background-color: #2c1e24;
+    }
+
+    .slideshow-window img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      opacity: 0;
+      transform: scale(1.06);
+      transition: opacity 1s ease-in-out, transform 4.2s ease-out;
+    }
+
+    .slideshow-window img.active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    /* =========================================
+       SECTION 3: NIGHT PALACE COUNTDOWN
+       ========================================= */
+    .section-footer {
+      position: relative;
+      background-color: #0b2238;
+      background-image:
+        linear-gradient(180deg, #0b2238 0%, #0b2238 14%, rgba(11, 34, 56, 0) 42%),
+        url('https://framerusercontent.com/images/ySQ0SbzHWfVo1ClVjS303cCa9E.png');
+      background-size: 100% 100%, 100% auto;
+      background-position: center top, center bottom;
+      background-repeat: no-repeat, no-repeat;
+      padding: 185px 20px clamp(440px, 64vw, 900px);
+      color: var(--amber);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .countdown-title {
+      font-family: 'Cormorant Upright', serif;
+      font-size: clamp(36px, 4.8vw, 52px);
+      font-weight: 400;
+      color: var(--gold-light);
+      margin-bottom: 26px;
+      text-shadow: 0 2px 12px rgba(4, 14, 28, 0.6);
+    }
+
+    /* Royal Split-Flap Flip Countdown */
+    .flip-countdown {
+      --card-w: clamp(80px, 8.6vw, 110px);
+      --card-h: clamp(86px, 9.2vw, 118px);
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      gap: clamp(12px, 2vw, 26px);
+      margin-bottom: 38px;
+    }
+
+    .flip-unit {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .flip-card {
+      position: relative;
+      width: var(--card-w);
+      height: var(--card-h);
+      border-radius: 12px;
+      background: #091a2d;
+      border: 1px solid rgba(227, 190, 105, 0.48);
+      box-shadow:
+        0 14px 28px rgba(3, 10, 20, 0.62),
+        0 0 24px rgba(227, 190, 105, 0.14),
+        inset 0 1px 0 rgba(255, 244, 200, 0.18);
+      perspective: 460px;
+      font-family: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+      font-weight: 700;
+      font-size: clamp(38px, 4.4vw, 58px);
+      font-variant-numeric: lining-nums tabular-nums;
+      letter-spacing: 0.02em;
+      color: var(--gold-light);
+    }
+
+    .flip-half {
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 50%;
+      overflow: hidden;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+
+    .flip-half span {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 200%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5), 0 0 18px rgba(227, 190, 105, 0.22);
+      user-select: none;
+    }
+
+    .flip-top,
+    .flip-leaf-top {
+      top: 0;
+      border-radius: 11px 11px 0 0;
+      background: linear-gradient(180deg, #173a5c 0%, #0f2942 100%);
+      border-bottom: 1px solid rgba(5, 14, 24, 0.85);
+    }
+
+    .flip-top span,
+    .flip-leaf-top span {
+      top: 0;
+    }
+
+    .flip-bottom,
+    .flip-leaf-bottom {
+      bottom: 0;
+      border-radius: 0 0 11px 11px;
+      background: linear-gradient(180deg, #0c2138 0%, #071626 100%);
+      border-top: 1px solid rgba(255, 238, 185, 0.08);
+    }
+
+    .flip-bottom span,
+    .flip-leaf-bottom span {
+      top: -100%;
+    }
+
+    .flip-leaf-top {
+      z-index: 3;
+      transform-origin: 50% 100%;
+      opacity: 0;
+    }
+
+    .flip-leaf-bottom {
+      z-index: 4;
+      transform-origin: 50% 0%;
+      transform: rotateX(90deg);
+      opacity: 0;
+    }
+
+    .flip-card.is-flipping .flip-leaf-top {
+      opacity: 1;
+      animation: flipTopFold 0.26s ease-in forwards;
+    }
+
+    .flip-card.is-flipping .flip-leaf-bottom {
+      opacity: 1;
+      animation: flipBottomUnfold 0.26s ease-out 0.24s forwards;
+    }
+
+    @keyframes flipTopFold {
+      0% {
+        transform: rotateX(0deg);
+      }
+
+      100% {
+        transform: rotateX(-90deg);
+      }
+    }
+
+    @keyframes flipBottomUnfold {
+      0% {
+        transform: rotateX(90deg);
+      }
+
+      100% {
+        transform: rotateX(0deg);
+      }
+    }
+
+    /* Center Split Seam & Champagne-Gold Metallic Side Hinges */
+    .flip-divider {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 50%;
+      height: 2px;
+      transform: translateY(-50%);
+      background: #05101c;
+      box-shadow: 0 1px 0 rgba(227, 190, 105, 0.16);
+      z-index: 6;
+      pointer-events: none;
+    }
+
+    .flip-hinge {
+      position: absolute;
+      top: 50%;
+      width: 5px;
+      height: 16px;
+      transform: translateY(-50%);
+      border-radius: 3px;
+      background: linear-gradient(180deg, #6e501a 0%, #fff0ba 38%, #c99d44 72%, #523a10 100%);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+      z-index: 7;
+      pointer-events: none;
+    }
+
+    .flip-hinge.left {
+      left: -2px;
+    }
+
+    .flip-hinge.right {
+      right: -2px;
+    }
+
+    .flip-label {
+      margin-top: 10px;
+      font-family: 'Aboreto', sans-serif;
+      font-size: clamp(10px, 1.05vw, 13px);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #e6c678;
+    }
+
+    .footer-note {
+      max-width: 460px;
+      font-family: 'Cormorant Upright', serif;
+      font-size: 16px;
+      line-height: 1.48;
+      color: var(--gold-light);
+      margin: 0 auto;
+    }
+
+    /* =========================================
+       MOBILE RESPONSIVE TUNING (<= 768px)
+       ========================================= */
+    @media (max-width: 768px) {
+      .music-btn {
+        top: 16px;
+        right: 16px;
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+      }
+
+      .section-hero {
+        background-size: 175% auto;
+        background-position: center -60vw;
+        padding: 0 16px 104px;
+      }
+
+      .hero-art-layer {
+        top: -60vw;
+        width: 175%;
+      }
+
+      .hero-spacer {
+        height: 232vw;
+      }
+
+      .hero-sky-title {
+        top: 5.5vw;
+        width: 90vw;
+      }
+
+      .hero-sky-eyebrow {
+        font-size: clamp(9px, 2.5vw, 11px);
+        letter-spacing: 0.2em;
+        margin-bottom: 5px;
+      }
+
+      .hero-sky-names {
+        font-size: clamp(22px, 6.4vw, 31px);
+        line-height: 1.04;
+      }
+
+      .hero-sky-names .sky-amp {
+        margin: 1px 0;
+      }
+
+      .hero-sky-date {
+        margin-top: 6px;
+        gap: 8px;
+        font-size: clamp(11px, 2.8vw, 13px);
+        letter-spacing: 0.12em;
+      }
+
+      .hero-sky-date::before,
+      .hero-sky-date::after {
+        width: 16px;
+      }
+
+      .lantern-wrap {
+        max-width: 11.5vw;
+      }
+
+      .lantern-wrap.mobile-hide {
+        display: none;
+      }
+
+      .lantern,
+      .lantern.fg,
+      .lantern.bg {
+        filter: drop-shadow(0 0 8px rgba(255, 130, 15, 0.32));
+      }
+
+      .invite-details {
+        margin: 0 auto 48px;
+      }
+
+      .bismillah {
+        font-size: 14px;
+        margin-bottom: 28px;
+      }
+
+      .bismillah .arabic {
+        font-size: 17px;
+      }
+
+      .invite-text {
+        font-size: clamp(19px, 5vw, 24px);
+        line-height: 1.35;
+      }
+
+      .invite-word {
+        font-size: clamp(50px, 14vw, 72px);
+        margin: 30px 0 12px;
+      }
+
+      .couple-large {
+        font-size: clamp(36px, 9.8vw, 54px);
+        margin: 26px 0;
+      }
+
+      .events-intro {
+        margin-top: 22px;
+      }
+
+      .events-grid {
+        margin: 16px auto 56px;
+      }
+
+      .event-card {
+        width: min(290px, 82vw);
+        height: auto;
+        aspect-ratio: 295 / 382;
+        padding: 34px 20px;
+      }
+
+      .event-card .flower-top {
+        width: clamp(92px, 28vw, 128px);
+        top: -18px;
+        right: -14px;
+      }
+
+      .event-card .flower-bottom {
+        width: clamp(82px, 24vw, 110px);
+        bottom: -16px;
+        left: 8px;
+      }
+
+      .event-card h3 {
+        font-size: 24px;
+        margin-bottom: 18px;
+      }
+
+      .cta-block {
+        margin: 20px 0 44px;
+        gap: 10px;
+      }
+
+      .cta-block h2 {
+        font-size: clamp(34px, 9.5vw, 48px);
+      }
+
+      .cta-block p {
+        font-size: 15px;
+      }
+
+      .pulse-ring {
+        width: 82px;
+        height: 82px;
+        margin-top: 12px;
+      }
+
+      .pulse-ring .inner {
+        width: 54px;
+        height: 54px;
+        border-width: 7px;
+      }
+
+      .seam-centerpiece {
+        width: min(370px, 94vw);
+      }
+
+      .section-couple {
+        padding: 120px 18px 104px;
+      }
+
+      .section-couple .sub-heading {
+        font-size: clamp(18px, 4.8vw, 24px);
+      }
+
+      .section-couple .main-heading {
+        font-size: clamp(34px, 9.5vw, 48px);
+        margin: 6px 0 24px;
+      }
+
+      .story-copy {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 44px;
+      }
+
+      .arch-wrapper {
+        width: min(420px, 88vw);
+        margin: 0 auto 60px;
+      }
+
+      .section-footer {
+        background-size: 100% 100%, 125% auto;
+        background-position: center top, center bottom;
+        padding: 96px 18px 82vw;
+      }
+
+      .countdown-title {
+        font-size: clamp(28px, 7.6vw, 38px);
+        margin-bottom: 20px;
+      }
+
+      .flip-countdown {
+        --card-w: clamp(64px, 18.5vw, 82px);
+        --card-h: clamp(70px, 20vw, 90px);
+        gap: clamp(8px, 2.6vw, 14px);
+        margin-bottom: 28px;
+      }
+
+      .flip-card {
+        border-radius: 10px;
+        font-size: clamp(28px, 8.2vw, 38px);
+      }
+
+      .flip-top,
+      .flip-leaf-top {
+        border-radius: 9px 9px 0 0;
+      }
+
+      .flip-bottom,
+      .flip-leaf-bottom {
+        border-radius: 0 0 9px 9px;
+      }
+
+      .flip-hinge {
+        width: 4px;
+        height: 13px;
+      }
+
+      .flip-label {
+        margin-top: 8px;
+        font-size: clamp(9px, 2.5vw, 11px);
+        letter-spacing: 0.12em;
+      }
+
+      .footer-note {
+        font-size: 15px;
+        margin-bottom: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Background Music & Orange Light Control -->
+  <audio id="bg-music" src="https://framerusercontent.com/assets/7dqA8jlZHij9fuyhj602jarV4eg.mp3" loop
+    preload="metadata"></audio>
+  <button class="music-btn" id="music-toggle" aria-label="Toggle Music" title="Play / Pause Music">
+    <svg id="music-icon" width="15" height="15" viewBox="0 0 16 16" fill="#222">
+      <path
+        d="M5.379 1.292C4.968 1.033 4.449 1.017 4.023 1.251C3.598 1.486 3.334 1.933 3.333 2.419V13.581C3.334 14.067 3.598 14.514 4.023 14.749C4.449 14.983 4.968 14.967 5.379 14.708L14.215 9.127C14.602 8.883 14.836 8.457 14.836 8C14.836 7.543 14.602 7.117 14.215 6.873Z" />
+    </svg>
+  </button>
+
+  <!-- SECTION 1: PALACE COURTYARD, FLOATING LANTERNS & EVENTS -->
+  <section class="section-hero">
+    <!-- Hero Twilight Sky Couple Names -->
+    <header class="hero-sky-title">
+      <div class="hero-sky-eyebrow">The Wedding of</div>
+      <h1 class="hero-sky-names">
+        Femi Farhana
+        <span class="sky-amp">&amp;</span>
+        Muhemmed Nibin
+      </h1>
+      <div class="hero-sky-date"><span><span class="num">23</span>rd December <span class="num">2026</span></span></div>
+    </header>
+
+    <!-- Synchronized Architectural Overlay: Royal Ivory-Marble & Gold Lotus Fountain -->
+    <div class="hero-art-layer" aria-hidden="true">
+      <div class="fountain-replacement">
+        <svg class="royal-fountain" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <!-- Soft feathered backdrop gradients matching palace walkway, sandstone curb & emerald pool -->
+            <radialGradient id="poolPatch" cx="50%" cy="54%" r="52%">
+              <stop offset="0%" stop-color="#48a389" />
+              <stop offset="72%" stop-color="#47a188" />
+              <stop offset="90%" stop-color="#47a188" stop-opacity="0.82" />
+              <stop offset="100%" stop-color="#47a188" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="walkwayFadeX" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#b89024" stop-opacity="0" />
+              <stop offset="18%" stop-color="#b89024" stop-opacity="0.92" />
+              <stop offset="50%" stop-color="#c39a2b" stop-opacity="0.96" />
+              <stop offset="82%" stop-color="#b89024" stop-opacity="0.92" />
+              <stop offset="100%" stop-color="#b89024" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="curbTopFadeX" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#d8ad2e" stop-opacity="0" />
+              <stop offset="18%" stop-color="#d8ad2e" stop-opacity="0.96" />
+              <stop offset="82%" stop-color="#d8ad2e" stop-opacity="0.96" />
+              <stop offset="100%" stop-color="#d8ad2e" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="curbFaceFadeX" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#c58709" stop-opacity="0" />
+              <stop offset="18%" stop-color="#c58709" stop-opacity="0.97" />
+              <stop offset="82%" stop-color="#c58709" stop-opacity="0.97" />
+              <stop offset="100%" stop-color="#c58709" stop-opacity="0" />
+            </linearGradient>
+            <radialGradient id="doorwayThreshold" cx="50%" cy="45%" r="52%">
+              <stop offset="0%" stop-color="#3a2f10" stop-opacity="0.95" />
+              <stop offset="68%" stop-color="#4b3c14" stop-opacity="0.8" />
+              <stop offset="100%" stop-color="#4b3c14" stop-opacity="0" />
+            </radialGradient>
+
+            <!-- Royal Marble & Burnished Gold Materials -->
+            <linearGradient id="ivoryBowl" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#fbf7e2" />
+              <stop offset="38%" stop-color="#efe5be" />
+              <stop offset="78%" stop-color="#d4bf85" />
+              <stop offset="100%" stop-color="#ae9353" />
+            </linearGradient>
+            <linearGradient id="ivoryLight" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#cbb479" />
+              <stop offset="28%" stop-color="#f5ecd0" />
+              <stop offset="52%" stop-color="#fffbeb" />
+              <stop offset="78%" stop-color="#e7d9ad" />
+              <stop offset="100%" stop-color="#bfa668" />
+            </linearGradient>
+            <linearGradient id="marbleFront" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f2e8c5" />
+              <stop offset="55%" stop-color="#decd99" />
+              <stop offset="100%" stop-color="#bba263" />
+            </linearGradient>
+            <linearGradient id="marbleSideL" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#e9dcaf" />
+              <stop offset="100%" stop-color="#ac9152" />
+            </linearGradient>
+            <linearGradient id="marbleSideR" x1="1" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#dfd09e" />
+              <stop offset="100%" stop-color="#9e8245" />
+            </linearGradient>
+            <linearGradient id="royalGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fff0b5" />
+              <stop offset="35%" stop-color="#dfb95e" />
+              <stop offset="70%" stop-color="#b5872b" />
+              <stop offset="100%" stop-color="#875d14" />
+            </linearGradient>
+            <radialGradient id="basinWater" cx="50%" cy="48%" r="55%">
+              <stop offset="0%" stop-color="#76d7bc" />
+              <stop offset="45%" stop-color="#3f9e84" />
+              <stop offset="100%" stop-color="#1e6150" />
+            </radialGradient>
+            <radialGradient id="poolShadow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#144437" stop-opacity="0.58" />
+              <stop offset="72%" stop-color="#195142" stop-opacity="0.3" />
+              <stop offset="100%" stop-color="#195142" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="waterSpray" x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96" />
+              <stop offset="55%" stop-color="#dcfaf1" stop-opacity="0.78" />
+              <stop offset="100%" stop-color="#fff6d6" stop-opacity="0.1" />
+            </linearGradient>
+            <radialGradient id="diyaHalo" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffd56a" stop-opacity="0.92" />
+              <stop offset="45%" stop-color="#ff8c1a" stop-opacity="0.48" />
+              <stop offset="100%" stop-color="#ff7a00" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="lotusPetal" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#fff7e8" />
+              <stop offset="100%" stop-color="#eab5b0" />
+            </linearGradient>
+          </defs>
+
+          <!-- 1. Feathered Seamless Background Mask (strictly behind stem & under pool basin) -->
+          <!-- Soft vertical fade across old terracotta stem (x=196..324, y=296..378) -->
+          <ellipse cx="260" cy="314" rx="46" ry="15" fill="url(#doorwayThreshold)" />
+          <rect x="196" y="324" width="128" height="20" fill="url(#walkwayFadeX)" />
+          <rect x="196" y="344" width="128" height="12" fill="url(#curbTopFadeX)" />
+          <rect x="196" y="356" width="128" height="22" fill="url(#curbFaceFadeX)" />
+          <!-- Feathered Emerald Pool Water Patch covering any shadow around old terracotta octagon -->
+          <ellipse cx="260" cy="412" rx="196" ry="56" fill="url(#poolPatch)" />
+
+          <!-- All New Royal Fountain Geometry Centered on Palace Mid-Arch (cx=260 -> translateX(+10)) -->
+          <g transform="translate(10, 0)">
+            <!-- 2. Animated Emerald Courtyard Pool Ripples & Soft Water Shadow -->
+            <ellipse cx="250" cy="443" rx="200" ry="27" fill="url(#poolShadow)" />
+            <ellipse class="fountain-ripple" cx="250" cy="435" rx="194" ry="24" stroke="#9be6cf" stroke-width="1.3"
+              opacity="0.5" />
+            <ellipse class="fountain-ripple delay-1" cx="250" cy="435" rx="194" ry="24" stroke="#f7e2a8"
+              stroke-width="1" opacity="0.45" />
+            <ellipse class="fountain-ripple delay-2" cx="250" cy="435" rx="194" ry="24" stroke="#9be6cf"
+              stroke-width="0.9" opacity="0.4" />
+
+            <!-- Shimmering Gold Reflection in Pool Water -->
+            <path d="M104 457 Q250 471 396 457 Q250 462 104 457 Z" fill="#ffd98e" opacity="0.28" />
+
+            <!-- 3. Lower Octagonal Carved Ivory-Marble & Gold Basin (covers old octagon edge-to-edge) -->
+            <g>
+              <polygon points="82,424 138,450 362,450 418,424 412,434 359,459 141,459 88,434" fill="#9c8144" />
+              <polygon points="80,394 140,422 140,451 80,424" fill="url(#marbleSideL)" stroke="#b79647"
+                stroke-width="1.2" />
+              <polygon points="140,422 360,422 360,451 140,451" fill="url(#marbleFront)" stroke="#c5a454"
+                stroke-width="1.2" />
+              <polygon points="360,422 420,394 420,424 360,451" fill="url(#marbleSideR)" stroke="#a38239"
+                stroke-width="1.2" />
+
+              <!-- Carved Mughal Arched Reliefs along Front Basin Wall -->
+              <g opacity="0.88">
+                <rect x="150" y="428" width="45" height="17" rx="4" fill="#d4be86" stroke="#b58d34" stroke-width="1" />
+                <path d="M155 445 V437 Q172.5 428 190 437 V445" fill="#efe4be" stroke="#c39a3b" stroke-width="0.9" />
+                <rect x="203" y="428" width="43" height="17" rx="4" fill="#d4be86" stroke="#b58d34" stroke-width="1" />
+                <path d="M208 445 V437 Q224.5 428 241 437 V445" fill="#efe4be" stroke="#c39a3b" stroke-width="0.9" />
+                <rect x="254" y="428" width="43" height="17" rx="4" fill="#d4be86" stroke="#b58d34" stroke-width="1" />
+                <path d="M259 445 V437 Q275.5 428 292 437 V445" fill="#efe4be" stroke="#c39a3b" stroke-width="0.9" />
+                <rect x="305" y="428" width="45" height="17" rx="4" fill="#d4be86" stroke="#b58d34" stroke-width="1" />
+                <path d="M310 445 V437 Q327.5 428 345 437 V445" fill="#efe4be" stroke="#c39a3b" stroke-width="0.9" />
+              </g>
+
+              <!-- Top Octagonal Rim Bevel & Inner Basin Water (back edge at y=358 covers old terracotta corners) -->
+              <polygon points="80,394 140,358 360,358 420,394 360,422 140,422" fill="#f7efcf" stroke="url(#royalGold)"
+                stroke-width="2.2" />
+              <polygon points="104,393 152,364 348,364 396,393 348,415 152,415" fill="url(#basinWater)" stroke="#9a7528"
+                stroke-width="1.5" />
+              <line x1="141" y1="421.5" x2="359" y2="421.5" stroke="#fffdf0" stroke-width="1.8" opacity="0.85" />
+
+              <!-- Corner Golden Lotus Finials on Basin Vertices -->
+              <g>
+                <circle cx="140" cy="422" r="4.8" fill="url(#royalGold)" />
+                <circle cx="140" cy="417" r="2.8" fill="#fff0b5" />
+                <circle cx="360" cy="422" r="4.8" fill="url(#royalGold)" />
+                <circle cx="360" cy="417" r="2.8" fill="#fff0b5" />
+                <circle cx="80" cy="394" r="4.2" fill="url(#royalGold)" />
+                <circle cx="420" cy="394" r="4.2" fill="url(#royalGold)" />
+              </g>
+
+              <!-- Basin Interior Concentric Ripples -->
+              <ellipse cx="250" cy="392" rx="112" ry="15" stroke="#9ff0da" stroke-width="1.2" opacity="0.5" />
+              <ellipse cx="250" cy="392" rx="78" ry="10" stroke="#ffe5a3" stroke-width="1" opacity="0.45" />
+
+              <!-- Floating Glowing Lotus Diyas inside the Emerald Basin -->
+              <g>
+                <circle class="fountain-diya-glow" cx="158" cy="392" r="13" fill="url(#diyaHalo)" />
+                <path d="M150 393 Q158 397 166 393 Q162 387 158 389 Q154 387 150 393 Z" fill="url(#lotusPetal)" />
+                <ellipse cx="158" cy="388" rx="2.2" ry="3.4" fill="#fff3b0" />
+                <ellipse cx="158" cy="388.5" rx="1.1" ry="2" fill="#ff981a" />
+
+                <circle class="fountain-diya-glow alt" cx="202" cy="401" r="11" fill="url(#diyaHalo)" />
+                <path d="M195 402 Q202 405 209 402 Q205.5 396.5 202 398.5 Q198.5 396.5 195 402 Z"
+                  fill="url(#lotusPetal)" />
+                <ellipse cx="202" cy="397.5" rx="1.9" ry="3" fill="#fff3b0" />
+
+                <circle class="fountain-diya-glow" cx="298" cy="401" r="11" fill="url(#diyaHalo)" />
+                <path d="M291 402 Q298 405 305 402 Q301.5 396.5 298 398.5 Q294.5 396.5 291 402 Z"
+                  fill="url(#lotusPetal)" />
+                <ellipse cx="298" cy="397.5" rx="1.9" ry="3" fill="#fff3b0" />
+
+                <circle class="fountain-diya-glow alt" cx="342" cy="392" r="13" fill="url(#diyaHalo)" />
+                <path d="M334 393 Q342 397 350 393 Q346 387 342 389 Q338 387 334 393 Z" fill="url(#lotusPetal)" />
+                <ellipse cx="342" cy="388" rx="2.2" ry="3.4" fill="#fff3b0" />
+                <ellipse cx="342" cy="388.5" rx="1.1" ry="2" fill="#ff981a" />
+              </g>
+            </g>
+
+            <!-- 4. Sculpted Mughal Lotus Pedestal Stem -->
+            <g>
+              <ellipse cx="250" cy="392" rx="48" ry="8.5" fill="#175242" opacity="0.55" />
+              <path d="M206 390 L214 379 H286 L294 390 Z" fill="url(#ivoryLight)" stroke="#b39140" stroke-width="1.2" />
+              <ellipse cx="250" cy="379" rx="36" ry="5.5" fill="#f7eed1" stroke="url(#royalGold)" stroke-width="1.4" />
+              <path d="M218 377 Q250 366 282 377 L272 366 H228 Z" fill="url(#royalGold)" />
+              <path d="M226 366 C228 340 232 315 224 287 H276 C268 315 272 340 274 366 Z" fill="url(#ivoryLight)"
+                stroke="#b69445" stroke-width="1.2" />
+              <path d="M235 366 C237 340 239 315 234 287 M245 366 V287 M255 366 V287 M265 366 C263 340 261 315 266 287"
+                stroke="#c3a461" stroke-width="1.3" opacity="0.72" />
+              <ellipse cx="250" cy="328" rx="23" ry="5" fill="url(#royalGold)" stroke="#f8e8b0" stroke-width="0.9" />
+              <path d="M218 288 Q234 277 250 288 Q266 277 282 288 L275 299 H225 Z" fill="url(#royalGold)"
+                stroke="#8c6318" stroke-width="1" />
+            </g>
+
+            <!-- 5. Cascading Crystalline Water Curtains (Bowl -> Lower Pool) -->
+            <g opacity="0.9">
+              <path class="fountain-stream" d="M150 252 Q142 322 145 389" stroke="#e9fff8" stroke-width="2"
+                stroke-linecap="round" />
+              <path class="fountain-stream alt" d="M178 261 Q172 328 174 391" stroke="#c7f7e9" stroke-width="1.8"
+                stroke-linecap="round" />
+              <path class="fountain-stream" d="M210 266 Q206 330 208 392" stroke="#f0fffb" stroke-width="1.9"
+                stroke-linecap="round" />
+              <path class="fountain-stream alt" d="M290 266 Q294 330 292 392" stroke="#f0fffb" stroke-width="1.9"
+                stroke-linecap="round" />
+              <path class="fountain-stream" d="M322 261 Q328 328 326 391" stroke="#c7f7e9" stroke-width="1.8"
+                stroke-linecap="round" />
+              <path class="fountain-stream alt" d="M350 252 Q358 322 355 389" stroke="#e9fff8" stroke-width="2"
+                stroke-linecap="round" />
+            </g>
+
+            <!-- 6. Lower Grand Scalloped Ivory-Marble Lotus Bowl (rim at y=234, back edge y=216 hides entire old terracotta bowl) -->
+            <g>
+              <path d="M134 235 C144 274 186 293 250 293 C314 293 356 274 366 235 Z" fill="url(#ivoryBowl)"
+                stroke="#b38e3a" stroke-width="1.6" />
+              <path d="M150 238 C158 267 185 284 206 289" stroke="#b59142" stroke-width="1.4" opacity="0.82" />
+              <path d="M178 240 C185 268 205 285 225 290" stroke="#b59142" stroke-width="1.5" opacity="0.85" />
+              <path d="M212 242 C216 269 229 286 240 292" stroke="#b59142" stroke-width="1.5" opacity="0.85" />
+              <path d="M250 243 V292" stroke="#b59142" stroke-width="1.6" opacity="0.85" />
+              <path d="M288 242 C284 269 271 286 260 292" stroke="#b59142" stroke-width="1.5" opacity="0.85" />
+              <path d="M322 240 C315 268 295 285 275 290" stroke="#b59142" stroke-width="1.5" opacity="0.85" />
+              <path d="M350 238 C342 267 315 284 294 289" stroke="#b59142" stroke-width="1.4" opacity="0.82" />
+
+              <circle cx="194" cy="265" r="2.2" fill="url(#royalGold)" />
+              <circle cx="223" cy="272" r="2.4" fill="url(#royalGold)" />
+              <circle cx="250" cy="274" r="2.6" fill="url(#royalGold)" />
+              <circle cx="277" cy="272" r="2.4" fill="url(#royalGold)" />
+              <circle cx="306" cy="265" r="2.2" fill="url(#royalGold)" />
+
+              <ellipse cx="250" cy="234" rx="118" ry="18" fill="#fcf7df" stroke="url(#royalGold)" stroke-width="2.4" />
+              <ellipse cx="250" cy="234" rx="105" ry="13.5" fill="url(#basinWater)" stroke="#9e7825"
+                stroke-width="1.2" />
+              <path d="M134 236 Q250 256 366 236" stroke="#fff7d1" stroke-width="2" stroke-linecap="round"
+                opacity="0.9" />
+            </g>
+
+            <!-- 7. Upper Tier Column, Scalloped Bowl & Golden Kalash Spire -->
+            <g>
+              <path d="M236 233 C239 217 240 201 237 188 H263 C260 201 261 217 264 233 Z" fill="url(#ivoryLight)"
+                stroke="#b38f3c" stroke-width="1.1" />
+              <ellipse cx="250" cy="210" rx="15" ry="3.8" fill="url(#royalGold)" />
+
+              <path class="fountain-stream" d="M202 178 Q194 205 196 233" stroke="#ecfff9" stroke-width="1.5"
+                stroke-linecap="round" />
+              <path class="fountain-stream alt" d="M221 181 Q217 207 218 235" stroke="#d5faf0" stroke-width="1.4"
+                stroke-linecap="round" />
+              <path class="fountain-stream" d="M279 181 Q283 207 282 235" stroke="#d5faf0" stroke-width="1.4"
+                stroke-linecap="round" />
+              <path class="fountain-stream alt" d="M298 178 Q306 205 304 233" stroke="#ecfff9" stroke-width="1.5"
+                stroke-linecap="round" />
+
+              <path d="M192 170 C199 187 220 195 250 195 C280 195 301 187 308 170 Z" fill="url(#ivoryBowl)"
+                stroke="#b38e3a" stroke-width="1.4" />
+              <path d="M215 173 C219 185 229 192 239 194 M250 174 V195 M285 173 C281 185 271 192 261 194"
+                stroke="#b59142" stroke-width="1.1" opacity="0.8" />
+              <ellipse cx="250" cy="170" rx="59" ry="9.5" fill="#fcf7df" stroke="url(#royalGold)" stroke-width="2" />
+              <ellipse cx="250" cy="170" rx="50" ry="6.6" fill="url(#basinWater)" />
+
+              <!-- Golden Kalash Finial Crown -->
+              <ellipse cx="250" cy="169" rx="17" ry="3.8" fill="#d8b256" />
+              <path d="M239 168 C241 158 244 152 250 148 C256 152 259 158 261 168 Z" fill="url(#royalGold)"
+                stroke="#9a711f" stroke-width="1" />
+              <circle cx="250" cy="143" r="7" fill="url(#royalGold)" stroke="#fff0b5" stroke-width="0.9" />
+              <path d="M245 139 Q250 126 250 121 Q250 126 255 139 Z" fill="url(#royalGold)" />
+            </g>
+
+            <!-- 8. Animated Crown Water Jet Plume & Shimmering Arcs -->
+            <g class="fountain-plume">
+              <path d="M244 125 Q246 94 250 78 Q254 94 256 125 Z" fill="url(#waterSpray)" />
+              <path d="M247 127 Q248 98 250 84 Q252 98 253 127 Z" fill="#ffffff" opacity="0.9" />
+              <path class="fountain-stream" d="M250 98 Q223 118 212 167" stroke="#eefefa" stroke-width="1.5"
+                stroke-linecap="round" opacity="0.82" />
+              <path class="fountain-stream alt" d="M250 98 Q277 118 288 167" stroke="#eefefa" stroke-width="1.5"
+                stroke-linecap="round" opacity="0.82" />
+              <circle cx="250" cy="73" r="2.2" fill="#ffffff" opacity="0.9" />
+              <circle cx="244" cy="86" r="1.5" fill="#e6fff8" opacity="0.85" />
+              <circle cx="256" cy="84" r="1.6" fill="#fff7d6" opacity="0.88" />
+              <circle cx="236" cy="102" r="1.4" fill="#e6fff8" opacity="0.75" />
+              <circle cx="264" cy="100" r="1.4" fill="#e6fff8" opacity="0.75" />
+            </g>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Multi-depth Continuous Bottom-to-Top Lantern Flow -->
+    <div class="lantern-field" id="lantern-field" aria-hidden="true">
+      <div class="lantern-wrap mobile-hide" style="left: 11%; width: 78px; --fall-dur: 22s; --fall-delay: -1.2s;">
+        <img class="lantern" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 4.8s; --rot-start: -6deg; --rot-end: 7deg; --sway-x: 8px;" alt="">
+      </div>
+      <div class="lantern-wrap bg-wrap mobile-hide"
+        style="left: 26%; width: 42px; --fall-dur: 30s; --fall-delay: -5.4s;">
+        <img class="lantern bg" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 5.8s; --rot-start: 4deg; --rot-end: -5deg; --sway-x: -5px;" alt="">
+      </div>
+      <div class="lantern-wrap mobile-hide" style="left: 56%; width: 64px; --fall-dur: 25s; --fall-delay: -3.1s;">
+        <img class="lantern" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 4.5s; --rot-start: -5deg; --rot-end: 6deg; --sway-x: 6px;" alt="">
+      </div>
+      <div class="lantern-wrap bg-wrap" style="left: 74%; width: 46px; --fall-dur: 27s; --fall-delay: -1.8s;">
+        <img class="lantern bg" src="https://framerusercontent.com/images/RXBpca6GqTplpajDfA7doITJQA.png"
+          style="--dur: 5.4s; --rot-start: 6deg; --rot-end: -4deg; --sway-x: -6px;" alt="">
+      </div>
+      <div class="lantern-wrap mobile-hide" style="left: 87%; width: 74px; --fall-dur: 23s; --fall-delay: -8.6s;">
+        <img class="lantern" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 5.1s; --rot-start: -7deg; --rot-end: 5deg; --sway-x: 7px;" alt="">
+      </div>
+      <div class="lantern-wrap" style="left: 1%; width: 122px; --fall-dur: 19s; --fall-delay: -2.4s;">
+        <img class="lantern fg" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 4.6s; --rot-start: -4deg; --rot-end: 8deg; --sway-x: 9px;" alt="">
+      </div>
+      <div class="lantern-wrap bg-wrap mobile-hide"
+        style="left: 26%; width: 52px; --fall-dur: 29s; --fall-delay: -14.2s;">
+        <img class="lantern bg" src="https://framerusercontent.com/images/RXBpca6GqTplpajDfA7doITJQA.png"
+          style="--dur: 5.6s; --rot-start: 5deg; --rot-end: -6deg; --sway-x: -6px;" alt="">
+      </div>
+      <div class="lantern-wrap mobile-hide" style="left: 66%; width: 56px; --fall-dur: 26s; --fall-delay: -11.5s;">
+        <img class="lantern" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 5.2s; --rot-start: -6deg; --rot-end: 6deg; --sway-x: 5px;" alt="">
+      </div>
+      <div class="lantern-wrap" style="left: 82%; width: 108px; --fall-dur: 20s; --fall-delay: -4.8s;">
+        <img class="lantern fg" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 4.7s; --rot-start: 4deg; --rot-end: -8deg; --sway-x: -8px;" alt="">
+      </div>
+      <div class="lantern-wrap mobile-hide" style="left: -1%; width: 186px; --fall-dur: 18s; --fall-delay: -6.5s;">
+        <img class="lantern fg" src="https://framerusercontent.com/images/RXBpca6GqTplpajDfA7doITJQA.png"
+          style="--dur: 5.4s; --rot-start: 6deg; --rot-end: 14deg; --sway-x: 10px;" alt="">
+      </div>
+      <div class="lantern-wrap bg-wrap mobile-hide"
+        style="left: 15%; width: 48px; --fall-dur: 31s; --fall-delay: -19.4s;">
+        <img class="lantern bg" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 5.8s; --rot-start: -4deg; --rot-end: 5deg; --sway-x: 4px;" alt="">
+      </div>
+      <div class="lantern-wrap mobile-hide" style="left: 71%; width: 70px; --fall-dur: 24s; --fall-delay: -16.0s;">
+        <img class="lantern" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 4.9s; --rot-start: -6deg; --rot-end: 7deg; --sway-x: -7px;" alt="">
+      </div>
+
+      <div class="lantern-wrap mobile-hide" style="left: 17%; width: 66px; --fall-dur: 25s; --fall-delay: -7.9s;">
+        <img class="lantern" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 4.4s; --rot-start: 5deg; --rot-end: -6deg; --sway-x: 7px;" alt="">
+      </div>
+      <div class="lantern-wrap bg-wrap mobile-hide"
+        style="left: 35%; width: 52px; --fall-dur: 29s; --fall-delay: -10.3s;">etlify
+        <img class="lantern bg" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 5.5s; --rot-start: -5deg; --rot-end: 6deg; --sway-x: -5px;" alt="">
+      </div>
+      <div class="lantern-wrap mobile-hide" style="left: 76%; width: 104px; --fall-dur: 21s; --fall-delay: -12.8s;">
+        <img class="lantern fg" src="https://framerusercontent.com/images/RXBpca6GqTplpajDfA7doITJQA.png"
+          style="--dur: 5.0s; --rot-start: -7deg; --rot-end: 5deg; --sway-x: 8px;" alt="">
+      </div>
+      <div class="lantern-wrap" style="left: 85%; width: 92px; --fall-dur: 22s; --fall-delay: -9.5s;">
+        <img class="lantern" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 4.7s; --rot-start: 4deg; --rot-end: -7deg; --sway-x: -6px;" alt="">
+      </div>
+      <div class="lantern-wrap mobile-hide" style="left: 26%; width: 56px; --fall-dur: 26s; --fall-delay: -21.0s;">
+        <img class="lantern" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 5.3s; --rot-start: -4deg; --rot-end: 6deg; --sway-x: 6px;" alt="">
+      </div>
+
+      <div class="lantern-wrap" style="left: 8%; width: 112px; --fall-dur: 20s; --fall-delay: -11.2s;">
+        <img class="lantern fg" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 5.1s; --rot-start: -6deg; --rot-end: 8deg; --sway-x: 8px;" alt="">
+      </div>
+      <div class="lantern-wrap mobile-hide" style="left: 74%; width: 68px; --fall-dur: 25s; --fall-delay: -18.3s;">
+        <img class="lantern" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 4.6s; --rot-start: 6deg; --rot-end: -5deg; --sway-x: -7px;" alt="">
+      </div>
+      <div class="lantern-wrap mobile-hide" style="left: 25%; width: 54px; --fall-dur: 27s; --fall-delay: -23.7s;">
+        <img class="lantern" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 5.7s; --rot-start: -5deg; --rot-end: 5deg; --sway-x: 5px;" alt="">
+      </div>
+      <div class="lantern-wrap mobile-hide" style="left: 15%; width: 108px; --fall-dur: 21s; --fall-delay: -15.6s;">
+        <img class="lantern fg" src="https://framerusercontent.com/images/RXBpca6GqTplpajDfA7doITJQA.png"
+          style="--dur: 4.9s; --rot-start: 5deg; --rot-end: -8deg; --sway-x: -9px;" alt="">
+      </div>
+      <div class="lantern-wrap bg-wrap mobile-hide"
+        style="left: 79%; width: 46px; --fall-dur: 30s; --fall-delay: -24.5s;">
+        <img class="lantern bg" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 5.4s; --rot-start: -7deg; --rot-end: 6deg; --sway-x: 6px;" alt="">
+      </div>
+      <div class="lantern-wrap" style="left: 4%; width: 88px; --fall-dur: 23s; --fall-delay: -20.2s;">
+        <img class="lantern" src="https://framerusercontent.com/images/DdFrH1xuj9wKnCb1V2cCwhyUujQ.png"
+          style="--dur: 5.2s; --rot-start: -5deg; --rot-end: 7deg; --sway-x: 7px;" alt="">
+      </div>
+      <div class="lantern-wrap" style="left: 86%; width: 82px; --fall-dur: 24s; --fall-delay: -14.8s;">
+        <img class="lantern" src="https://framerusercontent.com/images/RXBpca6GqTplpajDfA7doITJQA.png"
+          style="--dur: 5.6s; --rot-start: 5deg; --rot-end: -7deg; --sway-x: -7px;" alt="">
+      </div>
+    </div>
+
+    <div class="hero-spacer"></div>
+
+    <div class="invite-details reveal" id="invite">
+      <div class="bismillah">
+        <span class="arabic">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْم</span>
+        In the Name of Allah, the Most Beneficent, the Most Merciful.<br>
+        Oh Allah Guide this Marriage to the best of understanding, happiness, prosperity and success.
+      </div>
+
+      <p class="invite-text">
+        Mr. Siddique &amp; Mrs. Haseena<br>
+        <span style="font-size: 0.78em; opacity: 0.92;">Madholath(H), Karuvanpoyil, Koduvally</span>
+      </p>
+      <div class="divider-line" aria-hidden="true"></div>
+
+      <div class="invite-word">INVITE</div>
+      <p class="invite-text">
+        We cordially invite your esteemed presence with family to the<br>
+        auspicious occasion of the wedding ceremony of our daughter
+      </p>
+
+      <div class="couple-large">
+        <span>Femi Farhana</span>
+        <span>&amp;</span>
+        <span>Muhemmed Nibin</span>
+      </div>
+
+      <p class="invite-text">
+        (S/o Mr. Muneer &amp; Mrs. Naseema Muneer)<br>
+        <span style="font-size: 0.85em; opacity: 0.94;">Kunnath(H), Pullaavoor, Kattangal</span>
+      </p>
+      <p class="invite-text events-intro">Inshallah</p>
+    </div>
+
+    <!-- Wedding Ceremony Card -->
+    <div class="events-grid">
+      <div class="event-card reveal">
+        <img class="flower-top" src="https://framerusercontent.com/images/FLSOOveTOLX34LMuvOegzZoZ2eo.png" alt="">
+        <img class="flower-bottom" src="https://framerusercontent.com/images/ndc7VHWOkcPiELsDteUplHBg.png" alt="">
+        <h3>Wedding</h3>
+        <p style="font-style: italic; margin-bottom: 4px;">Inshallah</p>
+        <p>On Wednesday, <span class="num">23</span>rd December <span class="num">2026</span></p>
+        <p>At Our Home, Madholath House, Karuvanpoyil, Koduvally</p>
+        <p style="font-weight: 700; margin-top: 4px;"><span class="num">4.00</span> pm</p>
+        <a class="route-link" href="https://maps.google.com/?q=Madholath+House+Karuvanpoyil+Koduvally" target="_blank"
+          rel="noopener">See the route</a>
+      </div>
+    </div>
+
+    <!-- See The Route CTA -->
+    <div class="cta-block reveal" style="color: var(--gold-muted);">
+      <h2>See the<br>route</h2>
+      <p>Click to open the map</p>
+      <a class="pulse-ring" href="https://maps.google.com/?q=Madholath+House+Karuvanpoyil+Koduvally" target="_blank"
+        rel="noopener" style="color: var(--gold-muted);" aria-label="Open map route">
+        <span class="outer"></span>
+        <span class="inner"></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- SECTION 2: BRIDE & GROOM, ARCH PHOTO & ADD TO CALENDAR -->
+  <section class="section-couple" id="bride-and-groom">
+    <!-- Divider 1: Royal Mughal Floral Crest & F & M Monogram -->
+    <div class="seam-divider" aria-hidden="true">
+      <div class="seam-filigree-line"></div>
+      <div class="seam-centerpiece">
+        <svg viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="goldGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fff4c8" />
+              <stop offset="45%" stop-color="#e3be69" />
+              <stop offset="100%" stop-color="#a5792b" />
+            </linearGradient>
+            <linearGradient id="enamelTeal" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#967439" />
+              <stop offset="100%" stop-color="#5d4319" />
+            </linearGradient>
+          </defs>
+
+          <!-- Symmetrical Mughal Scrollwork Wings -->
+          <g fill="none" stroke="url(#goldGrad1)" stroke-linecap="round">
+            <path d="M40 105 C95 105, 118 74, 165 78 C202 81, 218 104, 245 105" stroke-width="2.6" />
+            <path d="M600 105 C545 105, 522 74, 475 78 C438 81, 422 104, 395 105" stroke-width="2.6" />
+            <path d="M76 105 C115 105, 134 134, 174 130 C205 127, 222 106, 248 105" stroke-width="2.2" />
+            <path d="M564 105 C525 105, 506 134, 466 130 C435 127, 418 106, 392 105" stroke-width="2.2" />
+            <path d="M126 84 C142 64, 174 62, 186 78" stroke-width="1.8" />
+            <path d="M514 84 C498 64, 466 62, 454 78" stroke-width="1.8" />
+            <path d="M142 126 C158 144, 186 144, 198 128" stroke-width="1.6" />
+            <path d="M498 126 C482 144, 454 144, 442 128" stroke-width="1.6" />
+          </g>
+
+          <!-- Lotus & Jasmine Accent Blooms on Wings -->
+          <g fill="#fbede2" stroke="url(#goldGrad1)" stroke-width="1.3">
+            <ellipse cx="164" cy="72" rx="7" ry="12" transform="rotate(-25 164 72)" />
+            <ellipse cx="152" cy="82" rx="6" ry="10" transform="rotate(-65 152 82)" />
+            <ellipse cx="176" cy="82" rx="6" ry="10" transform="rotate(20 176 82)" />
+            <circle cx="164" cy="82" r="4" fill="#e79300" />
+
+            <ellipse cx="476" cy="72" rx="7" ry="12" transform="rotate(25 476 72)" />
+            <ellipse cx="488" cy="82" rx="6" ry="10" transform="rotate(65 488 82)" />
+            <ellipse cx="464" cy="82" rx="6" ry="10" transform="rotate(-20 464 82)" />
+            <circle cx="476" cy="82" r="4" fill="#e79300" />
+          </g>
+
+          <!-- Gently Swaying Pearl & Gold Tassels -->
+          <g class="ornament-sway">
+            <line x1="205" y1="126" x2="205" y2="152" stroke="url(#goldGrad1)" stroke-width="1.5" />
+            <circle cx="205" cy="156" r="4.5" fill="#fbede2" stroke="url(#goldGrad1)" stroke-width="1.4" />
+            <path d="M205 161 L200 172 L210 172 Z" fill="url(#goldGrad1)" />
+          </g>
+          <g class="ornament-sway-delay">
+            <line x1="435" y1="126" x2="435" y2="152" stroke="url(#goldGrad1)" stroke-width="1.5" />
+            <circle cx="435" cy="156" r="4.5" fill="#fbede2" stroke="url(#goldGrad1)" stroke-width="1.4" />
+            <path d="M435 161 L430 172 L440 172 Z" fill="url(#goldGrad1)" />
+          </g>
+
+          <!-- Central Cusped Mughal Medallion -->
+          <path
+            d="M320 22 C334 34, 356 32, 368 46 C384 52, 394 70, 390 88 C402 102, 398 122, 386 134 C384 154, 366 168, 348 168 C336 182, 304 182, 292 168 C274 168, 256 154, 254 134 C242 122, 238 102, 250 88 C246 70, 256 52, 272 46 C284 32, 306 34, 320 22 Z"
+            fill="url(#goldGrad1)" stroke="#fff7d6" stroke-width="1.6" />
+          <circle cx="320" cy="105" r="61" fill="url(#enamelTeal)" stroke="#fff4c8" stroke-width="1.8" />
+          <circle cx="320" cy="105" r="53" fill="none" stroke="url(#goldGrad1)" stroke-width="1.2"
+            stroke-dasharray="2.5 4" />
+
+          <!-- Crescent & Star Crown Detail -->
+          <path d="M313 60 A7 7 0 1 0 326 65 A5.5 5.5 0 1 1 313 60 Z" fill="#f3ecba" />
+          <circle cx="324" cy="59" r="1.6" fill="#f3ecba" class="star-twinkle" />
+
+          <!-- Couple Monogram F & M -->
+          <text x="320" y="119" text-anchor="middle" fill="#fbede2" font-family="'Cormorant Upright', serif"
+            font-size="40" font-weight="600" letter-spacing="3">F &amp; M</text>
+          <path d="M292 134 Q320 144 348 134" fill="none" stroke="url(#goldGrad1)" stroke-width="1.4" />
+        </svg>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="sub-heading">meet the</div>
+      <h2 class="main-heading">bride and<br>groom</h2>
+    </div>
+
+    <p class="story-copy reveal">
+      We are both so delighted that you will be joining us to celebrate what we hope will be one of the happiest days of
+      our lives. With the heartfelt prayers of our parents and loved ones, we would
+      like to thank everyone most sincerely for their kindness and blessings. We are truly looking forward to welcoming
+      you at our home on this blessed day.
+    </p>
+
+    <!-- Ornate Arch Frame + Couple Photo Carousel -->
+    <div class="arch-wrapper reveal">
+      <img class="arch-frame-overlay" src="https://framerusercontent.com/images/54JwjUrKR8txnFhN4dFmme3FzoQ.png"
+        alt="Ornate Arch Frame">
+      <div class="slideshow-window" id="couple-slideshow">
+        <img class="active" src="images/couple-1.jpg" style="object-position: center 22%;"
+          alt="Femi Farhana and Muhemmed Nibin Portrait 1">
+        <img src="images/couple-2.jpg" style="object-position: center 20%;"
+          alt="Femi Farhana and Muhemmed Nibin Portrait 2">
+        <img src="images/couple-3.jpg" style="object-position: center 50%;"
+          alt="Femi Farhana and Muhemmed Nibin Portrait 3">
+      </div>
+    </div>
+
+    <!-- Add to Calendar CTA -->
+    <div class="cta-block reveal" id="add-to-calendar" style="color: var(--cream);">
+      <h2>Add to<br>calendar</h2>
+      <p>Click to save <span class="num">23</span>rd December <span class="num">2026</span> · <span
+          class="num">4.00</span> pm</p>
+      <a class="pulse-ring"
+        href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding+of+Femi+Farhana+%26+Muhemmed+Nibin&amp;dates=20261223T103000Z/20261223T143000Z&amp;details=In+the+Name+of+Allah%2C+we+cordially+invite+you+with+family+to+the+wedding+ceremony+of+Femi+Farhana+%26+Muhemmed+Nibin.+Inshallah+at+4.00+pm.&amp;location=Madholath+House%2C+Karuvanpoyil%2C+Koduvally"
+        target="_blank" rel="noopener" style="color: var(--cream);" aria-label="Add wedding to Google Calendar">
+        <span class="outer"></span>
+        <span class="inner"></span>
+      </a>
+      <a class="calendar-ics-link" id="download-ics" href="#" download="Femi-Farhana-Muhemmed-Nibin-Wedding.ics">
+        Or save to Apple / Outlook Calendar (.ics)
+      </a>
+    </div>
+  </section>
+
+  <!-- SECTION 3: NIGHT PALACE COUNTDOWN -->
+  <footer class="section-footer">
+    <!-- Divider 2: Celestial Crescent Arch, Hanging Fanoos Lantern & Stars -->
+    <div class="seam-divider" aria-hidden="true">
+      <div class="seam-filigree-line seam-filigree-night"></div>
+      <div class="seam-centerpiece">
+        <svg viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="goldGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fff5cc" />
+              <stop offset="50%" stop-color="#e5be66" />
+              <stop offset="100%" stop-color="#a27524" />
+            </linearGradient>
+            <radialGradient id="fanoosCore" cx="50%" cy="50%" r="52%">
+              <stop offset="0%" stop-color="#fff8cf" />
+              <stop offset="45%" stop-color="#ffb229" />
+              <stop offset="100%" stop-color="#f86800" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+
+          <!-- Celestial Filigree Wings Rising Smoothly from the Scalloped Night Horizon -->
+          <g fill="none" stroke="url(#goldGrad3)" stroke-linecap="round">
+            <path d="M46 115 C106 115, 140 88, 194 96 C224 100, 238 112, 250 115" stroke-width="2.2" />
+            <path d="M594 115 C534 115, 500 88, 446 96 C416 100, 402 112, 390 115" stroke-width="2.2" />
+            <path d="M126 116 C154 134, 194 134, 218 116" stroke-width="1.6" />
+            <path d="M514 116 C486 134, 446 134, 422 116" stroke-width="1.6" />
+          </g>
+
+          <!-- Solid Night Mughal Arch Canopy Extending Seamlessly into #0b2238 Below -->
+          <path d="M248 117 C252 64, 286 30, 320 18 C354 30, 388 64, 392 117 Z" fill="#0b2238" />
+          <path d="M248 116 C252 64, 286 30, 320 18 C354 30, 388 64, 392 116" fill="none" stroke="url(#goldGrad3)"
+            stroke-width="3.2" stroke-linecap="round" />
+          <path d="M262 115 C266 72, 292 42, 320 34 C348 42, 374 72, 378 115" fill="none" stroke="#fff4c8"
+            stroke-width="1.1" stroke-dasharray="3 4" />
+
+          <!-- Antique Gold Crescent Moon -->
+          <path d="M306 58 A22 22 0 1 0 338 78 A18 18 0 1 1 306 58 Z" fill="url(#goldGrad3)" />
+
+          <!-- Central Glowing Hanging Fanoos Lantern -->
+          <g class="ornament-sway">
+            <line x1="320" y1="36" x2="320" y2="92" stroke="url(#goldGrad3)" stroke-width="1.6" />
+            <circle cx="320" cy="130" r="36" fill="url(#fanoosCore)" class="fanoos-glow" />
+            <path d="M306 108 Q320 90 334 108 Z" fill="url(#goldGrad3)" stroke="#fff4c8" stroke-width="1" />
+            <path d="M303 108 L337 108 L332 148 L308 148 Z" fill="#ffb838" fill-opacity="0.9" stroke="url(#goldGrad3)"
+              stroke-width="2" />
+            <line x1="320" y1="108" x2="320" y2="148" stroke="#8a5f19" stroke-width="1.3" />
+            <path d="M305 124 Q320 116 335 124" fill="none" stroke="#8a5f19" stroke-width="1.2" />
+            <path d="M308 148 L332 148 L320 164 Z" fill="url(#goldGrad3)" />
+            <circle cx="320" cy="170" r="3.2" fill="#f3ecba" />
+          </g>
+
+          <!-- Twinkling 4-Point Stars & Hanging Star Charms -->
+          <g class="ornament-sway-delay">
+            <line x1="176" y1="96" x2="176" y2="142" stroke="url(#goldGrad3)" stroke-width="1.3" />
+            <path d="M176 140 L179 148 L187 151 L179 154 L176 162 L173 154 L165 151 L173 148 Z" fill="#f3ecba"
+              class="star-twinkle" />
+          </g>
+          <g class="ornament-sway-delay">
+            <line x1="464" y1="96" x2="464" y2="142" stroke="url(#goldGrad3)" stroke-width="1.3" />
+            <path d="M464 140 L467 148 L475 151 L467 154 L464 162 L461 154 L453 151 L461 148 Z" fill="#f3ecba"
+              class="star-twinkle-slow" />
+          </g>
+
+          <path d="M226 68 L228 73 L233 75 L228 77 L226 82 L224 77 L219 75 L224 73 Z" fill="#f3ecba"
+            class="star-twinkle" />
+          <path d="M414 68 L416 73 L421 75 L416 77 L414 82 L412 77 L407 75 L412 73 Z" fill="#f3ecba"
+            class="star-twinkle-slow" />
+          <circle cx="132" cy="148" r="2.2" fill="#f3ecba" class="star-twinkle-slow" />
+          <circle cx="508" cy="148" r="2.2" fill="#f3ecba" class="star-twinkle" />
+        </svg>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <h3 class="countdown-title">The countdown begins</h3>
+      <div class="flip-countdown" id="countdown" aria-label="Wedding countdown timer"></div>
+
+      <p class="footer-note">
+        Our families are excited that you are able to join us in celebrating what we hope will be one of the happiest
+        days of our lives.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // 1. Background Music Toggle with Play/Pause Icon
+    const audio = document.getElementById('bg-music');
+    const musicBtn = document.getElementById('music-toggle');
+    const musicIcon = document.getElementById('music-icon');
+    let isPlaying = false;
+
+    function setIcon(playing) {
+      if (playing) {
+        musicIcon.innerHTML = `
+          <rect x="3" y="2" width="3.5" height="12" rx="1"/>
+          <rect x="9.5" y="2" width="3.5" height="12" rx="1"/>
+        `;
+      } else {
+        musicIcon.innerHTML = `
+          <path d="M5.379 1.292C4.968 1.033 4.449 1.017 4.023 1.251C3.598 1.486 3.334 1.933 3.333 2.419V13.581C3.334 14.067 3.598 14.514 4.023 14.749C4.449 14.983 4.968 14.967 5.379 14.708L14.215 9.127C14.602 8.883 14.836 8.457 14.836 8C14.836 7.543 14.602 7.117 14.215 6.873Z"/>
+        `;
+      }
+    }
+
+    musicBtn.addEventListener('click', () => {
+      if (isPlaying) {
+        audio.pause();
+        isPlaying = false;
+        setIcon(false);
+      } else {
+        audio.play().then(() => {
+          isPlaying = true;
+          setIcon(true);
+        }).catch(() => { });
+      }
+    });
+
+    // 2. Sync Lantern Rise Distance with Hero Section Height
+    const heroSection = document.querySelector('.section-hero');
+    const lanternField = document.getElementById('lantern-field');
+
+    function syncLanternHeight() {
+      if (heroSection && lanternField) {
+        lanternField.style.setProperty('--hero-h', `${heroSection.offsetHeight}px`);
+      }
+    }
+
+    syncLanternHeight();
+    if ('ResizeObserver' in window && heroSection) {
+      new ResizeObserver(syncLanternHeight).observe(heroSection);
+    } else {
+      window.addEventListener('resize', syncLanternHeight, { passive: true });
+    }
+
+    // 3. Entrance Animations on Scroll
+    const observer = new IntersectionObserver((entries) => {
+      let delayIdx = 0;
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const delay = (delayIdx % 3) * 90;
+          delayIdx++;
+          setTimeout(() => {
+            entry.target.classList.add('is-visible');
+          }, delay);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // 4. Couple Portrait Carousel inside Ornate Arch Frame
+    const slides = document.querySelectorAll('#couple-slideshow img');
+    let currentSlide = 0;
+    setInterval(() => {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }, 2800);
+
+    // 5. Royal Split-Flap Countdown Timer (Wednesday 23rd December 2026, 4:00 pm IST)
+    const targetDate = new Date('2026-12-23T16:00:00+05:30').getTime();
+    const countdownEl = document.getElementById('countdown');
+    const flipUnits = {};
+
+    [
+      ['days', 'DAYS'],
+      ['hours', 'HOURS'],
+      ['minutes', 'MINUTES'],
+      ['seconds', 'SECONDS']
+    ].forEach(([key, label]) => {
+      const unit = document.createElement('div');
+      unit.className = 'flip-unit';
+      unit.innerHTML = `
+        <div class="flip-card">
+          <div class="flip-half flip-top"><span>00</span></div>
+          <div class="flip-half flip-bottom"><span>00</span></div>
+          <div class="flip-half flip-leaf-top"><span>00</span></div>
+          <div class="flip-half flip-leaf-bottom"><span>00</span></div>
+          <div class="flip-divider" aria-hidden="true"></div>
+          <div class="flip-hinge left" aria-hidden="true"></div>
+          <div class="flip-hinge right" aria-hidden="true"></div>
+        </div>
+        <div class="flip-label">${label}</div>
+      `;
+      countdownEl.appendChild(unit);
+      const card = unit.querySelector('.flip-card');
+      flipUnits[key] = {
+        card,
+        top: card.querySelector('.flip-top span'),
+        bottom: card.querySelector('.flip-bottom span'),
+        leafTop: card.querySelector('.flip-leaf-top span'),
+        leafBottom: card.querySelector('.flip-leaf-bottom span'),
+        val: null,
+        timer: null
+      };
+    });
+
+    function setFlipValue(slot, nextVal) {
+      if (slot.val === null) {
+        slot.val = nextVal;
+        slot.top.textContent = nextVal;
+        slot.bottom.textContent = nextVal;
+        return;
+      }
+      if (slot.val === nextVal) return;
+
+      const prevVal = slot.val;
+      slot.val = nextVal;
+      clearTimeout(slot.timer);
+      slot.card.classList.remove('is-flipping');
+
+      slot.top.textContent = nextVal;
+      slot.bottom.textContent = prevVal;
+      slot.leafTop.textContent = prevVal;
+      slot.leafBottom.textContent = nextVal;
+
+      void slot.card.offsetWidth;
+      slot.card.classList.add('is-flipping');
+
+      slot.timer = setTimeout(() => {
+        slot.bottom.textContent = nextVal;
+        slot.card.classList.remove('is-flipping');
+      }, 520);
+    }
+
+    function updateCountdown() {
+      const diff = Math.max(0, targetDate - Date.now());
+      const values = {
+        days: String(Math.floor(diff / (1000 * 60 * 60 * 24))).padStart(2, '0'),
+        hours: String(Math.floor((diff / (1000 * 60 * 60)) % 24)).padStart(2, '0'),
+        minutes: String(Math.floor((diff / 1000 / 60) % 60)).padStart(2, '0'),
+        seconds: String(Math.floor((diff / 1000) % 60)).padStart(2, '0')
+      };
+
+      Object.keys(flipUnits).forEach(key => setFlipValue(flipUnits[key], values[key]));
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // 6. Generate .ics Calendar Download Link (Apple / Outlook Calendar)
+    const icsLink = document.getElementById('download-ics');
+    if (icsLink) {
+      const icsContent = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Femi Farhana & Muhemmed Nibin//Wedding Invitation//EN',
+        'BEGIN:VEVENT',
+        'UID:femi-nibin-20261223@wedding',
+        'DTSTAMP:20261204T180000Z',
+        'DTSTART:20261223T103000Z',
+        'DTEND:20261223T143000Z',
+        'SUMMARY:Wedding of Femi Farhana & Muhemmed Nibin',
+        'DESCRIPTION:In the Name of Allah, we cordially invite your esteemed presence with family to the wedding ceremony of Femi Farhana & Muhemmed Nibin. Inshallah at 4.00 pm.',
+        'LOCATION:Madholath House, Karuvanpoyil, Koduvally',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+      icsLink.href = URL.createObjectURL(new Blob([icsContent], { type: 'text/calendar;charset=utf-8' }));
+    }
+  </script>
+</body>
+
+</html>
